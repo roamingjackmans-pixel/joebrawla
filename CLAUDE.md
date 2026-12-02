@@ -4,7 +4,7 @@ A 3D side-view fighting game (SF6/Tekken presentation, SF rules + Tekken juggles
 Browser, static files, three.js. Online 1v1 with 4-digit friend/room codes (rollback netcode over PeerJS,
 MQTT relay fallback), 4 bot difficulties, couch, training, arcade ladder, Survival, Boss Rush.
 Hosted at `https://josephjackman.com/games/joebrawla/` from the `ready` branch of
-`roamingjackmans-pixel/joebrawla` via the `games` repo (`C:\dev\DungeonJoe\deploy\library.json`).
+`roamingjackmans-pixel/joebrawla` via the `games` repo (`C:\dev\GamesSite\deploy\library.json`).
 
 ## How we work
 - Owner (2026-11-19): **build everything without stopping**; decide, log it in `docs/DECISIONS.md`, keep going.
